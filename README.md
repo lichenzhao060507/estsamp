@@ -2,20 +2,31 @@
 
 Audit which observations move between estimation samples. Requires Stata 16.0 or later and uses official commands only.
 
-## Install from GitHub
+## Install
 
-Install the latest version directly in Stata:
+### From SSC (recommended)
+
+`estsamp` is published on the Boston College Statistical Software Components (SSC) archive:
 
 ```stata
-net install estsamp, from("https://raw.githubusercontent.com/lichenzhao060507/estsamp/main") replace
+ssc install estsamp, replace
 help estsamp
 ```
 
-To pin release `v1.0.0`, replace `main` with `v1.0.0` in the URL above. Stata treats the example script as an ancillary file. In a fresh session and a writable directory, run:
+To also copy the example script (`estsamp_example.do`) into your current working directory:
 
 ```stata
-net get estsamp, from("https://raw.githubusercontent.com/lichenzhao060507/estsamp/main")
+ssc install estsamp, all replace
 do estsamp_example.do
+```
+
+### From GitHub (development / pinned release)
+
+Install directly from GitHub (`main` or tag `v1.0.0`):
+
+```stata
+net install estsamp, from("https://raw.githubusercontent.com/lichenzhao060507/estsamp/main") replace
+net get estsamp, from("https://raw.githubusercontent.com/lichenzhao060507/estsamp/main")
 ```
 
 For offline installation from a cloned local directory, replace the URL with the local folder path containing `stata.toc`.
