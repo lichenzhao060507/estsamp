@@ -1,0 +1,10 @@
+v 3
+d estsamp: Audit estimation samples, missingness and balance
+d Author: Chenzhao Li, Zhejiang University of Technology
+d Contact: lichenzhao@zjut.edu.cn
+d Requires: Stata 16.0
+d Distribution-Date: 20261229
+d License: MIT
+f estsamp.ado
+f estsamp.sthlp
+f estsamp_example.do

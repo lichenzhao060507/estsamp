@@ -1,0 +1,7 @@
+# Stata logs and local test artifacts
+*.log
+*.smcl
+*.dta
+plus/
+.DS_Store
+Thumbs.db
